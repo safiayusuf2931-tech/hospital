@@ -1,0 +1,279 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    display: flex;
+    background-color: whitesmoke;
+    width: 100%;
+    height: 100%;
+    color: black;
+    position: sticky;
+    width: 100%;
+    top: 0px;
+    left: 0px;
+    z-index: 1000;
+    box-shadow: 3px 3px 6px 1px black;
+    gap: 50px;   
+    
+}
+
+
+.header ul button{
+    width: 200px;
+    height: 20px;
+    background-color: #4da6ff;
+    border: none;
+    padding: 4px 10px 15px 20px;
+    border-radius: 5px;
+    margin-right: 50px;
+
+}
+
+ a:hover{
+    color: #4da6ff;
+}
+.header h1 span{
+    margin-left: 20px;
+    color: #4da6ff;
+}
+.ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    gap: 20%;
+    margin-left: 120px;
+    margin-top: 10px;
+    color: white;
+    font-size: 20px;
+    
+}
+
+.min{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 30px;
+    gap: 80px;
+    align-items: center;
+    animation: dhaqaaq 9s;
+}
+
+.left{
+    background-color: whitesmoke;
+    width: 500px;
+    height: 300px;
+    padding-top: 50px;
+    border-radius: 15px;
+    padding-left: 100px;
+    animation: xul 10s;
+    
+}
+
+.left h1{
+    padding: 5px;
+}
+.left p{
+    width: 400px;
+    padding-top: 30px;
+    font-size: 20px;
+}
+.left button{
+    padding: 10px 20px;
+    margin-top: 20px;
+    background-color: #2a7fba;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}
+.right img{
+    width: 550px;
+    height: 350px;
+    border-radius: 15px;
+    animation: yusuf 5s;
+}
+
+
+
+.image{
+    display: flex;
+    margin-top: 50px;
+    animation: img 5s;
+}
+
+
+.left1 img{
+    width: 500px;
+    height: 350px;
+    
+}
+.right1{
+    width: 550px;
+    height: 350px;
+    margin-top: 40px;
+    margin-left: 200px;
+    animation: right 5s;
+}
+
+ 
+.right1 h1{
+    font-size: 36px;
+    p{
+        font-size: 16px;
+    }
+}
+.divs{
+    display: flex;
+    justify-content: space-around;
+    
+}
+
+
+#safo{
+    width: 300px;
+    height: 80px;
+    background-color: #f5f5f5;
+    border: solid 1px;
+    padding: 8px 10px;
+    animation: div 5s;
+}
+#sac{
+     width: 200px;
+    height: 90px;
+    background-color: #f5f5f5;
+    border: solid 1px;
+    padding: 10px 25px 15px;
+    animation: div 9s;
+}
+#sac p{
+    font-size: 13px;
+}
+#sac h1{
+       font-size: 15px;
+}
+#sac i{
+    padding-left: 80px;
+    font-size: 25px;
+}
+#qas{
+     width: 300px;
+    height: 80px;
+    background-color: #f5f5f5;
+    border: solid 1px;
+    padding: 10px 10px;
+    animation: qas 10s;
+    
+}
+
+.caasho{
+    display: flex;
+    margin-top: 50px;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: 40px;
+    margin-right: 40px;
+    animation: caisha 20s;
+    
+}
+
+.caasho img{
+    width: 200px;
+    height: 200px;
+    
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 200px;
+    gap: 80px;
+    padding-left: 50px;
+    margin-top: 40px;
+    align-items: center;
+    background-color: #0d1b2a;
+    padding: 50px 30px;
+    color: white;
+    border-top: 2px solid #1e3a5f;
+    padding: 6px 15px;
+    animation: header 15s;
+}
+
+
+
+.footer h2{
+    font-size: 18px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+.footer p{
+    font-size: 14px;
+    margin-bottom: 10px;
+    align-items: center;
+    color: #bbb;
+
+}
+.footer a{
+    font-size: 14px;
+    margin-bottom: 10px;
+    align-items: center;
+    color: #bbb;
+
+}
+
+.footer ul{
+    list-style: none;
+}
+.hr{
+    margin-top: -70px;
+    margin: -30px 0;
+    border: 1px solid #444;
+    
+    
+}
+.f{
+    display: flex;
+}
+.z{
+    display: flex;
+}
+.a{
+    display: flex;
+}
+@media(max-width:768px){
+    .header{
+        flex-direction: column;
+        background-color: red;
+        color: blue;
+        padding-left: 10px;
+
+    }
+    .header ul{
+        display: none;
+    }
+    .min{
+        display: block;
+    }
+    .image{
+        flex-direction: column;
+    }
+    .divs{
+        flex-direction: column;
+     color: #1e3a5f;
+     border: #4da6ff;
+    }
+    .safo{
+        margin-left: 100px;
+    }
+    .caasho{
+        flex-direction: column;
+    }
+    .img{
+        margin-left: 70px;
+
+    }
+    .footer{
+        flex-direction: column;
+        background-color: #4da6ff;
+        height: 1000px;
+    }
+    
+}

@@ -1,0 +1,398 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.header{
+    display: flex;
+    background-color:#ffffff;
+    width: 100%;
+    height: 40px;
+    color: black;
+    position: fixed;
+    width: 100%;
+    top: 0px;
+    left: 0px;
+    box-shadow: 3px 3px 6px 1px black;
+    padding: 6px 20px; 
+    align-items: center;
+    animation: sacdi 5s;
+}
+
+.header ul button{
+    width: 200px;
+    height: 20px;
+    background-color: #4da6ff;
+    border: none;
+    padding: 4px 10px 15px 20px;
+    border-radius: 5px;
+    margin-right: 50px;
+}
+.header h1 span{
+    margin-left: 20px;
+    color: #4da6ff;
+}
+.ul{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    gap: 20%;
+    margin-left: 250px;
+    margin-top: 10px;
+    color: white;
+    font-size: 20px;
+}
+.button{
+    width: 300px;
+    height: 100px;
+    background-color: aqua;
+    padding: 15px 20px;
+}
+.box{
+    margin-top: 80px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #f8fafc;
+    width: 100%;
+    animation: ras 8s;
+}
+
+.right img{
+    width: 300px;
+    height: 200px;
+    border-radius: 6px;
+}
+.left{
+    margin-top: 40px;
+    margin-left: 30px;
+}
+.left p{
+    font-size: 14px;
+    padding-top: 30px;
+}
+#flex{
+    display: grid;
+    grid-template-columns: 2,1fr;
+
+
+}
+
+#y{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    gap: 50px;
+}
+.col{
+    display: flex;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 20px;
+    gap: 50px;
+}
+
+
+#fom{
+     margin-top: 30px;
+    margin-left: 0px;
+    padding: 10px 5px 20px;
+    background-color:whitesmoke;
+    width: 600px;
+    height: 400px;
+    border-radius: 12px;
+    animation: dhaqaaq 5s;
+}
+
+#flex input{
+    width: 200px;
+    height: 50px;
+    padding-left: 30px;
+    outline: none;
+}
+
+#fom button{
+    width: 400px;
+    height: 30px;
+    margin-top: 20px;
+    margin-left: 60px;
+    border: none;
+    background-color: #0d6efd;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 10px;
+}
+.ahmed{
+    display: flex;
+    gap: 160px;
+    margin-left: 20px;
+    margin-top: 20px;
+    
+}
+#o input{
+    margin-left: -70px;
+    
+}
+#qas input{
+     width: 450px;
+    height: 80px;
+    margin-top: 20px;
+    margin-left: 20px;
+    padding-right: 20px;
+
+}
+
+.u i{
+    position: relative;
+    width: 100px;
+    
+}
+.u input{
+    width: 100%;
+    
+    
+}
+.u i{
+    position: absolute;
+    left: -4px;
+    padding-top: 15px;
+}
+#s i{
+ position: relative;
+    width: 100px;
+}
+#s input{
+      width: 100%;
+}
+#s i{
+    position: absolute;
+    left: 280px;
+    padding-top: 17px;
+}
+.n i{
+    position: relative;
+    width: 100px;
+}
+.n input{
+      width: 100%;
+}
+.n i{
+     position: absolute;
+    left: -8px;
+    padding-top: 18px;
+}
+
+#i i{
+position: relative;
+    width: 100px;
+}
+#i input{
+    width: 100%;
+}
+
+#i i{
+     position: absolute;
+    left: 278px;
+    padding-top: 18px;
+}
+#x i{
+    position: relative;
+    width: 100px;
+}
+#x input{
+    width: 100%;
+}
+#x i{
+     position: absolute;
+    left: -4px;
+    padding-top: 18px;
+}
+#o i{
+    position: relative;
+    width: 100px;
+}
+#o input{
+  width: 100%;
+  
+}
+#o i{
+   position: absolute;
+    left: 280px;
+    padding-top: 18px;
+}
+#qas i{
+     position: relative;
+    width: 100px;
+}
+#qas input{
+    width: 80%;
+
+}
+#qas i{
+    position: absolute;
+    left: -10px;
+    padding-top: 57px;
+}
+.safiyo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#right{
+     margin-top: 30px;
+    margin-left: 0px;
+    padding: 10px 5px 20px;
+    background-color:whitesmoke;
+    width: 600px;
+    height: 400px;
+    border-radius: 12px;
+    padding-top: 20px;
+    padding-left: 30px;
+    animation: qaa 9s;
+}
+
+#right h1{
+    font-size: 20px;
+}
+.text{
+    background-color: white;
+    width: 90%;
+    height: 50px;
+    margin-top: 8px;
+    padding: 10px 20px 15px;
+}
+#wac {
+    display: flex;
+    gap: 10px;
+}
+.text1{
+    background-color: white;
+    width: 90%;
+    height: 70px;
+    margin-top: 8px;
+    padding: 10px;
+}
+#is{
+    display: flex;
+}
+.text2{
+    background-color: white;
+    width: 90%;
+    height: 60px;
+    margin-top: 6px;
+    padding: 10px;
+}
+.yuu{
+    display: flex;
+}
+.yuu i{
+    margin-top: 12px;
+}
+.text3{
+    background-color: white;
+    width: 90%;
+    height: 70px;
+    margin-top: 8px;
+    padding: 10px;
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    height: 200px;
+    gap: 80px;
+    padding-left: 50px;
+    margin-top: 40px;
+    align-items: center;
+    background-color: #0d1b2a;
+    padding: 50px 30px;
+    color: white;
+    border-top: 2px solid #1e3a5f;
+    padding: 6px 15px;
+    animation: footer 5s;
+}
+
+
+.footer h2{
+    font-size: 18px;
+    margin-bottom: 15px;
+    align-items: center;
+}
+.footer p{
+    font-size: 16px;
+    margin-bottom: 10px;
+    align-items: center;
+    color: #bbb;
+
+}
+.footer a{
+    font-size: 14px;
+    margin-bottom: 10px;
+    align-items: center;
+    color: #bbb;
+
+}
+a:hover{
+    color: #4da6ff;
+}
+.footer ul{
+    list-style: none;
+}
+.hr{
+    margin-top: -70px;
+    margin: -30px 0;
+    border: 1px solid #444;
+    
+    
+}
+.f{
+    display: flex;
+}
+.z{
+    display: flex;
+}
+.a{
+    display: flex;
+}
+@media(max-width:768px){
+    .header{
+        flex-direction: column;
+        color: white;
+        font-size: 10px;
+        background-color:blue;
+        
+        
+    }
+    .header ul{
+        font-size: 30px;
+        flex-direction: column;
+        display: none;
+    
+    }
+    .box{
+        display: block;
+        .left{
+            margin-left: 200px;
+            background-color: antiquewhite;
+        }
+        .right{
+            margin-left: 300px;
+            margin-top: 40px;
+        }
+        
+        form i{
+            margin-left: 80px;
+        }
+    }
+    .safiyo{
+        flex-direction: column;
+        
+    }
+    
+   
+    .footer{
+        flex-direction: column;
+        align-items: center;
+        height: 1000px;
+        background-color: #334155;
+    }
+}
